@@ -9,7 +9,10 @@ COPY server /build/server
 WORKDIR /build/server
 RUN cargo build --release
 
-FROM debian:bookworm-slim
+# Sozo 1.8.7 and Katana 1.7.1 need glibc 2.39. Ubuntu 24.04 has it.
+FROM ubuntu:24.04
+
+ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl tar \
