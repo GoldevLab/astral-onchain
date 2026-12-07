@@ -29,6 +29,8 @@ El cliente de esa red lee `manifest_sepolia.json`.
 
 El cliente de presentación (`client/`) enlaza el motor en `../motor`, el repo [astral-clash-arena](https://github.com/GoldevLab/astral-clash-arena). Sin esa carpeta hermana, `cargo test` del cliente no compila. El servidor web (`server/`) no lo necesita.
 
+La demo pública está en https://astral-onchain.fly.dev/
+
 ## Probarlo en la web
 
 `server/` sirve un formulario. Cada envío abre una partida en el Katana local, compromete y revela. En Fly ese Katana vive dentro de la misma máquina y no se publica.
