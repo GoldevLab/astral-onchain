@@ -1,0 +1,28 @@
+[world]
+name = "Astral Clash"
+description = "1v1 on Starknet Sepolia. The Motor engine only presents the chain."
+seed = "astral"
+
+[namespace]
+default = "astral"
+
+[env]
+rpc_url = "https://api.cartridge.gg/x/starknet/sepolia"
+# Cuenta de Sepolia con STRK. No pegues aquí la clave de Katana (seed 0).
+account_address = "0x0"
+private_key = "0x0"
+
+[writers]
+"astral-Counter" = ["astral-actions"]
+"astral-Clash" = ["astral-actions"]
+"astral-Seat" = ["astral-actions"]
+"astral-Body" = ["astral-actions"]
+"astral-Commitment" = ["astral-actions"]
+"astral-Opened" = ["astral-actions"]
+"astral-Joined" = ["astral-actions"]
+"astral-Beat" = ["astral-actions"]
+"astral-Config" = ["astral-admin"]
+
+[init_call_args]
+"astral-actions" = []
+"astral-admin" = []

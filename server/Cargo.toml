@@ -1,0 +1,18 @@
+[package]
+name = "astral-web"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+description = "Plays one Astral Clash beat on the local Katana and shows the pose"
+
+[[bin]]
+name = "astral-web"
+path = "src/main.rs"
+
+[dependencies]
+getrandom = "0.2"
+starknet-crypto = "0.7"
+tiny_http = "0.12"
+
+[patch.crates-io]
+size-of = { path = "../client/vendor/size-of" }

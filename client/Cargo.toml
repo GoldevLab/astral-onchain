@@ -1,0 +1,19 @@
+[package]
+name = "astral-present"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+description = "Presents Astral Clash chain state with the Motor engine"
+
+[[bin]]
+name = "astral-play"
+path = "src/bin/astral-play.rs"
+
+[dependencies]
+arena = { path = "../../motor/crates/arena" }
+glam = "0.30"
+starknet-crypto = "0.7"
+getrandom = "0.2"
+
+[patch.crates-io]
+size-of = { path = "vendor/size-of" }

@@ -1,0 +1,28 @@
+[package]
+name = "size-of"
+version = "0.1.5"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Patched size-of 0.1.5: drops ABIs rustc 1.100 no longer accepts"
+publish = false
+
+[features]
+default = []
+std = []
+derive = []
+ahash = []
+ahash-std = []
+arcstr = []
+bigdecimal = []
+chrono = []
+fxhash = []
+hashbrown = []
+num-bigint = []
+ordered-float = []
+rust_decimal = []
+time = []
+time-std = []
+xxhash-rust = []
+xxhash-xxh3 = []
+xxhash-xxh32 = []
+xxhash-xxh64 = []

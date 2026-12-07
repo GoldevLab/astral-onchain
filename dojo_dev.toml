@@ -1,0 +1,27 @@
+[world]
+name = "Astral Clash"
+description = "1v1 on Starknet. The Motor engine only presents the chain."
+seed = "astral"
+
+[namespace]
+default = "astral"
+
+[env]
+rpc_url = "http://localhost:5050/"
+account_address = "0x127fd5f1fe78a71f8bcd1fec63e3fe2f0486b6ecd5c86a0466c3a21fa5cfcec"
+private_key = "0xc5b2fcab997346f3ea1c00b002ecf6f382c5f9c9659a3894eb783c5320f912"
+
+[writers]
+"astral-Counter" = ["astral-actions"]
+"astral-Clash" = ["astral-actions"]
+"astral-Seat" = ["astral-actions"]
+"astral-Body" = ["astral-actions"]
+"astral-Commitment" = ["astral-actions"]
+"astral-Opened" = ["astral-actions"]
+"astral-Joined" = ["astral-actions"]
+"astral-Beat" = ["astral-actions"]
+"astral-Config" = ["astral-admin"]
+
+[init_call_args]
+"astral-actions" = []
+"astral-admin" = []
